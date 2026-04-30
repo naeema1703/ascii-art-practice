@@ -6,7 +6,7 @@ import (
 
 func main() {
 	input := "ummulqulsum"
-	for i, ch := range input {
-		fmt.Printf("index=%d mother=%c rune=%d\n", i, ch, ch)
+	for _, ch := range input {
+		fmt.Printf("mother=%c name =%q rune=%d\n", ch, ch, ch)
 	}
 }
